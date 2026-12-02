@@ -1,9 +1,10 @@
 {
     "releases": {
         "stable": "2.1.25",
-        "experimental": "2.1.25"
+        "experimental": "2.1.26"
     },
     "versions": {
+        "2.1.26": "28f23a8eba5308a99b7c089307aa14a620ffdb575b6fe9fffbb36e071600795b",
         "2.1.25": "78da2f5aa99e9e0af7586d6bf82c04aae91165d53036720dabb26e855688f3ae",
         "2.1.24": "c49b66cff90aceff87b30f2973af0df7f51712cb2ee3153e0169d9bed46a964f",
         "2.1.23": "4633250f7747676279fb210a1717ba34caed6b9890c951fb3e469eefe43c46b9",
